@@ -1,0 +1,121 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+      font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: hsl(217, 54%, 11%); 
+}
+
+.card{
+   max-width: 360px;
+   background-color:  hsl(216, 50%, 16%);
+   padding: 20px;
+   box-sizing: border-box;
+   box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.title{
+    color: white;
+}
+
+.title:hover{
+    color: hsl(178, 100%, 50%);
+}
+
+.image-container:hover .overlay{
+    display: block;
+}
+
+.image-container:hover .eye{
+    display: block;
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+   
+}
+
+.eye{
+    height: 40px;
+    width: 40px;
+    position: absolute;
+    top: 43%;
+    left: 44%;
+    display: none;
+}
+
+.overlay{
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color:hsl(178, 100%, 50%);
+    display: none;
+    opacity: 0.5;
+
+}
+
+.equ{
+    width: 320px;
+    height: 320px;
+border-radius: 16px;
+    
+}
+
+
+
+.description{
+color: hsl(215, 51%, 70%);
+}
+
+.style{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+
+
+h4{
+    color: white;
+}
+
+hr{
+    border-color: rgb(47, 65, 91);
+}
+
+.bottom{
+    display: flex;
+    align-items: center;
+}
+
+.bottom img{
+    width: 30px;
+    height: 30px;
+    margin-right: 15px;
+    border-radius: 50px;
+    border: 1px solid white;
+}
+
+.text1 {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
